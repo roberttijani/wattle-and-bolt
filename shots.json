@@ -1,0 +1,6 @@
+[
+  { "name": "01-title.jpg", "query": "?capture=1&seed=42" },
+  { "name": "02-farmyard-stealth.jpg", "query": "?capture=2&seed=42" },
+  { "name": "03-kitchen-hazards.jpg", "query": "?capture=3&seed=42" },
+  { "name": "04-end-screen.jpg", "query": "?capture=4&seed=42" }
+]

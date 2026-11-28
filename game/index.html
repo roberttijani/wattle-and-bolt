@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wattle &amp; Bolt - Escape the Thanksgiving Table</title>
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23b84a1e'/><circle cx='16' cy='14' r='6' fill='%23f5c469'/><path d='M16 19l4 6h-8z' fill='%23d92b2b'/></svg>">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.min.js"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="game-canvas" aria-label="Wattle and Bolt: 3D Thanksgiving turkey escape game"></canvas>
+<div id="ui-root"></div>
+<p id="sr-status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
